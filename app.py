@@ -161,7 +161,8 @@ DATA_PATH = Path("data/eurusd_simulated.csv")
 
 @st.cache_resource
 def load_model():
-    return joblib.load(MODEL_PATH)
+    import model as training_module
+    return training_module.model
 
 @st.cache_data
 def load_data():
